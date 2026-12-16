@@ -1,5 +1,5 @@
 <div align="center">
-<img src="docs/meow-hero.svg" width="100%" alt="Physics study notes — Meow Carlo, Academic librarian"/>
+<img src="docs/meow-original.svg" width="100%" alt="Physics study notes — Meow Carlo, Academic librarian"/>
 </div>
 
 # Physics study notes
