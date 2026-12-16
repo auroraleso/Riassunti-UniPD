@@ -15,3 +15,10 @@ Italian-language university study material organized by subject.
 Academic archive; execution and completeness have not been independently verified. Original files are preserved.
 
 [Back to the scientific profile](https://github.com/auroraleso)
+
+<details>
+<summary>🐈 Observe the quantum cat</summary>
+
+Measurement complete: the cat is asleep. Again.
+
+</details>
